@@ -1,0 +1,608 @@
+<testsuites id="" name="" tests="28" failures="13" skipped="0" errors="0" time="338.54753999999997">
+<testsuite name="e2e\aurora-background.spec.js" timestamp="2025-11-11T07:53:48.636Z" hostname="chromium" tests="10" failures="1" skipped="0" time="24.105" errors="0">
+<testcase name="极光背景组件测试 › 页面加载 - 极光背景应该显示" classname="e2e\aurora-background.spec.js" time="2.924">
+</testcase>
+<testcase name="极光背景组件测试 › 文字和按钮显示 - 应该显示标题和操作按钮" classname="e2e\aurora-background.spec.js" time="1.426">
+</testcase>
+<testcase name="极光背景组件测试 › 按钮点击 - 点击立即体验按钮应该显示主应用" classname="e2e\aurora-background.spec.js" time="2.575">
+</testcase>
+<testcase name="极光背景组件测试 › 动画效果 - 文字渐变动画应该正常工作" classname="e2e\aurora-background.spec.js" time="1.433">
+</testcase>
+<testcase name="极光背景组件测试 › 响应式 - 移动设备应该适配" classname="e2e\aurora-background.spec.js" time="1.312">
+</testcase>
+<testcase name="极光背景组件测试 › 暗黑模式支持 - 应该支持系统暗黑模式" classname="e2e\aurora-background.spec.js" time="1.481">
+</testcase>
+<testcase name="极光背景组件测试 › 按钮交互 - 点击反馈应该正常" classname="e2e\aurora-background.spec.js" time="3.028">
+</testcase>
+<testcase name="极光背景组件测试 › 图形渲染 - CSS动画应该工作" classname="e2e\aurora-background.spec.js" time="1.533">
+<failure message="aurora-background.spec.js:107:3 图形渲染 - CSS动画应该工作" type="FAILURE">
+<![CDATA[  [chromium] › e2e\aurora-background.spec.js:107:3 › 极光背景组件测试 › 图形渲染 - CSS动画应该工作 ───────────────────
+
+    Error: expect(received).not.toBe(expected) // Object.is equality
+
+    Expected: not "none"
+
+      134 |     })
+      135 |
+    > 136 |     expect(animation.animationName).not.toBe('none')
+          |                                         ^
+      137 |     expect(parseFloat(animation.animationDuration)).toBeGreaterThan(0)
+      138 |     expect(animation.background.includes('gradient')).toBe(true)
+      139 |   })
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\aurora-background.spec.js:136:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="极光背景组件测试 › 颜色和对比度 - 文字应该清晰可读" classname="e2e\aurora-background.spec.js" time="3.746">
+</testcase>
+<testcase name="极光背景组件测试 › 性能 - 极光动画不应影响主要功能" classname="e2e\aurora-background.spec.js" time="4.647">
+</testcase>
+</testsuite>
+<testsuite name="e2e\data-persistence.spec.js" timestamp="2025-11-11T07:53:48.636Z" hostname="chromium" tests="4" failures="2" skipped="0" time="58.104" errors="0">
+<testcase name="数据持久化测试 › 本地存储数据完整保存 - 任务和项目数据应该存在" classname="e2e\data-persistence.spec.js" time="5.691">
+</testcase>
+<testcase name="数据持久化测试 › 新创建任务应该自动保存" classname="e2e\data-persistence.spec.js" time="11.715">
+<failure message="data-persistence.spec.js:44:3 新创建任务应该自动保存" type="FAILURE">
+<![CDATA[  [chromium] › e2e\data-persistence.spec.js:44:3 › 数据持久化测试 › 新创建任务应该自动保存 ───────────────────────────
+
+    Error: 无法找到并点击选择器: button:has-text("新建任务"), .apple-button:has-text("新建任务")
+    当前页面内容包含: 项目管理系统
+    高效的看板式任务管理工具
+    立即体验...
+
+       at support\test-helpers.js:74
+
+      72 |   // 如果所有选择器都失败了，记录当前页面内容
+      73 |   const currentContent = await page.locator('body').innerText()
+    > 74 |   throw new Error(`无法找到并点击选择器: ${selectorArray.join(', ')}\n当前页面内容包含: ${currentContent.slice(0, 200)}...`)
+         |         ^
+      75 | }
+      76 |
+      77 | /**
+        at waitAndClick (C:\Users\K\Desktop\project-management-app\tests\support\test-helpers.js:74:9)
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\data-persistence.spec.js:50:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="数据持久化测试 › 组件间数据同步 - 任务状态变更后应该是持久化的" classname="e2e\data-persistence.spec.js" time="30.409">
+<failure message="data-persistence.spec.js:74:3 组件间数据同步 - 任务状态变更后应该是持久化的" type="FAILURE">
+<![CDATA[  [chromium] › e2e\data-persistence.spec.js:74:3 › 数据持久化测试 › 组件间数据同步 - 任务状态变更后应该是持久化的 ──────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.hover: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('.kanban-task').filter({ hasText: '数据同步测试任务' })
+
+
+      91 |     // 改变任务状态（通过拖拽或按钮）
+      92 |     const taskCard = await page.locator('.kanban-task').filter({ hasText: '数据同步测试任务' })
+    > 93 |     await taskCard.hover()
+         |                    ^
+      94 |
+      95 |     // 尝试找到完成按钮
+      96 |     const completeBtn = await taskCard.locator('button:has-text("完成")').first()
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\data-persistence.spec.js:93:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="数据持久化测试 › 页面刷新后数据完整性" classname="e2e\data-persistence.spec.js" time="10.289">
+</testcase>
+</testsuite>
+<testsuite name="e2e\task-management.spec.js" timestamp="2025-11-11T07:53:48.636Z" hostname="chromium" tests="14" failures="10" skipped="0" time="220.096" errors="0">
+<testcase name="任务管理核心功能测试 › 应用主界面 - 应该显示默认项目" classname="e2e\task-management.spec.js" time="12.697">
+<failure message="task-management.spec.js:27:3 应用主界面 - 应该显示默认项目" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:27:3 › 任务管理核心功能测试 › 应用主界面 - 应该显示默认项目 ────────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('body')
+    Timeout: 5000ms
+    Expected pattern: /待办|进行中|已完|todo|progress|done/
+    Received string:  "
+        项目管理系统高效的看板式任务管理工具立即体验·········
+    "
+
+    Call log:
+      - Expect "toContainText" with timeout 5000ms
+      - waiting for locator('body')
+        9 × locator resolved to <body>…</body>
+          - unexpected value "
+        项目管理系统高效的看板式任务管理工具立即体验
+        
+      
+    
+    "
+
+
+      49 |     } else {
+      50 |       // 最小化检查 - 只要应用加载就算成功
+    > 51 |       await expect(page.locator('body')).toContainText(/待办|进行中|已完|todo|progress|done/)
+         |                                          ^
+      52 |     }
+      53 |   })
+      54 |
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:51:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 任务CRUD操作 › 创建新任务 - 点击新建任务按钮" classname="e2e\task-management.spec.js" time="30.349">
+<failure message="task-management.spec.js:56:5 创建新任务 - 点击新建任务按钮" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:56:5 › 任务管理核心功能测试 › 任务CRUD操作 › 创建新任务 - 点击新建任务按钮 ─────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('button.apple-button:has-text("新建任务")')
+
+
+      56 |     test('创建新任务 - 点击新建任务按钮', async ({ page }) => {
+      57 |       // 点击新建任务按钮 - 使用正确的CSS选择器
+    > 58 |       await page.click('button.apple-button:has-text("新建任务")')
+         |                  ^
+      59 |
+      60 |       // 等待模态框出现 - 使用正确的模态框选择器
+      61 |       await page.waitForSelector('[role="dialog"], .modal, .modal-container', { state: 'visible' })
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:58:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 任务CRUD操作 › 编辑现有任务 - 修改任务信息" classname="e2e\task-management.spec.js" time="11.439">
+<failure message="task-management.spec.js:105:5 编辑现有任务 - 修改任务信息" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:105:5 › 任务管理核心功能测试 › 任务CRUD操作 › 编辑现有任务 - 修改任务信息 ─────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.kanban-task-card:has-text("原始任务标题"), .kanban-task:has-text("原始任务标题")').first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('.kanban-task-card:has-text("原始任务标题"), .kanban-task:has-text("原始任务标题")').first()
+
+
+      120 |       // 找到任务卡片
+      121 |       const taskCard = await page.locator(`.kanban-task-card:has-text("${originalData.title}"), .kanban-task:has-text("${originalData.title}")`).first()
+    > 122 |       await expect(taskCard).toBeVisible()
+          |                              ^
+      123 |
+      124 |       // 悬停卡片并查找编辑按钮（如果有）
+      125 |       await taskCard.hover()
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:122:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 任务CRUD操作 › 删除任务 - 确认删除操作" classname="e2e\task-management.spec.js" time="10.806">
+<failure message="task-management.spec.js:164:5 删除任务 - 确认删除操作" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:164:5 › 任务管理核心功能测试 › 任务CRUD操作 › 删除任务 - 确认删除操作 ───────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.kanban-task-card:has-text("待删除测试任务"), .kanban-task:has-text("待删除测试任务")').first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('.kanban-task-card:has-text("待删除测试任务"), .kanban-task:has-text("待删除测试任务")').first()
+
+
+      176 |       // 找到并准备删除任务
+      177 |       const taskCard = await page.locator(`.kanban-task-card:has-text("${testTask.title}"), .kanban-task:has-text("${testTask.title}")`).first()
+    > 178 |       await expect(taskCard).toBeVisible()
+          |                              ^
+      179 |
+      180 |       // 悬停寻找删除按钮（如果存在）
+      181 |       await taskCard.hover()
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:178:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 任务CRUD操作 › 切换任务完成状态 - 标记任务为完成" classname="e2e\task-management.spec.js" time="11.36">
+<failure message="task-management.spec.js:209:5 切换任务完成状态 - 标记任务为完成" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:209:5 › 任务管理核心功能测试 › 任务CRUD操作 › 切换任务完成状态 - 标记任务为完成 ──────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.kanban-task-card:has-text("测试完成任务"), .kanban-task:has-text("测试完成任务")').first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('.kanban-task-card:has-text("测试完成任务"), .kanban-task:has-text("测试完成任务")').first()
+
+
+      224 |       // 找到任务卡片
+      225 |       const taskCard = await page.locator(`.kanban-task-card:has-text("${testTask.title}"), .kanban-task:has-text("${testTask.title}")`).first()
+    > 226 |       await expect(taskCard).toBeVisible()
+          |                              ^
+      227 |
+      228 |       // 查找完成按钮（如果存在）
+      229 |       const completeButton = await taskCard.locator('button:has-text("完成"), .complete-btn').first()
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:226:30
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 看板功能 › 拖拽任务 - 在不同状态列之间移动" classname="e2e\task-management.spec.js" time="10.727">
+<failure message="task-management.spec.js:259:5 拖拽任务 - 在不同状态列之间移动" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:259:5 › 任务管理核心功能测试 › 看板功能 › 拖拽任务 - 在不同状态列之间移动 ───────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.kanban-task-card:has-text("待办移动任务"), .kanban-task:has-text("待办移动任务")').first()
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 5000ms
+      - waiting for locator('.kanban-task-card:has-text("待办移动任务"), .kanban-task:has-text("待办移动任务")').first()
+
+
+      272 |       // 找到待办任务
+      273 |       const sourceTask = await page.locator(`.kanban-task-card:has-text("${todoTask.title}"), .kanban-task:has-text("${todoTask.title}")`).first()
+    > 274 |       await expect(sourceTask).toBeVisible()
+          |                                ^
+      275 |
+      276 |       // 找到目标列
+      277 |       const targetColumn = await page.locator('.kanban-column').filter({ hasText: '进行中' }).first()
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:274:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 看板功能 › 快速添加任务 - 在列内直接创建（如果不存在则跳过）" classname="e2e\task-management.spec.js" time="6.382">
+</testcase>
+<testcase name="任务管理核心功能测试 › 看板功能 › 列操作 - 折叠和展开列（如果不存在则跳过）" classname="e2e\task-management.spec.js" time="5.742">
+</testcase>
+<testcase name="任务管理核心功能测试 › 看板功能 › 任务搜索 - 过滤任务内容" classname="e2e\task-management.spec.js" time="30.39">
+<failure message="task-management.spec.js:371:5 任务搜索 - 过滤任务内容" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:371:5 › 任务管理核心功能测试 › 看板功能 › 任务搜索 - 过滤任务内容 ───────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('button.apple-button.secondary:has-text("搜索")')
+
+
+      385 |
+      386 |       // 点击搜索按钮 - 使用正确的选择器
+    > 387 |       await page.click('button.apple-button.secondary:has-text("搜索")')
+          |                  ^
+      388 |
+      389 |       // 等待搜索框出现
+      390 |       await page.waitForSelector('.search-box, .search-input', { state: 'visible' })
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:387:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 看板功能 › 优先级过滤 - 只显示特定优先级任务" classname="e2e\task-management.spec.js" time="30.331">
+<failure message="task-management.spec.js:403:5 优先级过滤 - 只显示特定优先级任务" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:403:5 › 任务管理核心功能测试 › 看板功能 › 优先级过滤 - 只显示特定优先级任务 ──────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('button.apple-button.secondary:has-text("筛选")')
+
+
+      418 |
+      419 |       // 打开过滤选项
+    > 420 |       await page.click('button.apple-button.secondary:has-text("筛选")')
+          |                  ^
+      421 |
+      422 |       // 等待筛选面板出现
+      423 |       await page.waitForSelector('.filter-area, .search-filter-area', { state: 'visible' }, { timeout: 5000 })
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:420:18
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 数据统计 › 任务统计 - 显示正确的计数信息" classname="e2e\task-management.spec.js" time="15.807">
+<failure message="task-management.spec.js:442:5 任务统计 - 显示正确的计数信息" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:442:5 › 任务管理核心功能测试 › 数据统计 › 任务统计 - 显示正确的计数信息 ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('.statistics-panel, .sidebar')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" with timeout 10000ms
+      - waiting for locator('.statistics-panel, .sidebar')
+
+
+      450 |       // 检查侧边栏统计
+      451 |       const statsPanel = await page.locator('.statistics-panel, .sidebar')
+    > 452 |       await expect(statsPanel).toBeVisible({ timeout: 10000 })
+          |                                ^
+      453 |
+      454 |       // 检查总数统计
+      455 |       await expect(statsPanel).toContainText(/总数|总|汇总/) // 检查统计信息
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:452:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="任务管理核心功能测试 › 数据统计 › 空状态处理 - 当没有任务时显示提示" classname="e2e\task-management.spec.js" time="7.75">
+</testcase>
+<testcase name="任务管理核心功能测试 › 键盘导航支持 - 基本键盘交互（如果不存在则跳过）" classname="e2e\task-management.spec.js" time="5.846">
+</testcase>
+<testcase name="任务管理核心功能测试 › 响应式设计 - 移动设备适配" classname="e2e\task-management.spec.js" time="30.47">
+<failure message="task-management.spec.js:509:3 响应式设计 - 移动设备适配" type="FAILURE">
+<![CDATA[  [chromium] › e2e\task-management.spec.js:509:3 › 任务管理核心功能测试 › 响应式设计 - 移动设备适配 ─────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.evaluate: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('.board-columns')
+
+
+      515 |
+      516 |     // 检查看板列样式
+    > 517 |     const boardStyles = await page.locator('.board-columns').evaluate(el => {
+          |                                                              ^
+      518 |       return window.getComputedStyle(el).gridTemplateColumns
+      519 |     })
+      520 |
+        at C:\Users\K\Desktop\project-management-app\tests\e2e\task-management.spec.js:517:62
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\error-context.md
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\video.webm]]
+
+[[ATTACHMENT|e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

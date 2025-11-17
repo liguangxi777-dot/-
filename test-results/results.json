@@ -1,0 +1,1654 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\K\\Desktop\\project-management-app\\playwright.config.ts",
+    "rootDir": "C:/Users/K/Desktop/project-management-app/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/junit.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/K/Desktop/project-management-app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/K/Desktop/project-management-app/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/K/Desktop/project-management-app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/K/Desktop/project-management-app/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/K/Desktop/project-management-app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "C:/Users/K/Desktop/project-management-app/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/K/Desktop/project-management-app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Chrome",
+        "name": "Mobile Chrome",
+        "testDir": "C:/Users/K/Desktop/project-management-app/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/K/Desktop/project-management-app/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "Mobile Safari",
+        "name": "Mobile Safari",
+        "testDir": "C:/Users/K/Desktop/project-management-app/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": {
+      "command": "npm run dev",
+      "url": "http://localhost:5173",
+      "reuseExistingServer": true,
+      "timeout": 120000
+    }
+  },
+  "suites": [
+    {
+      "title": "e2e\\aurora-background.spec.js",
+      "file": "e2e/aurora-background.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "极光背景组件测试",
+          "file": "e2e/aurora-background.spec.js",
+          "line": 3,
+          "column": 6,
+          "specs": [
+            {
+              "title": "页面加载 - 极光背景应该显示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2924,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:53:49.509Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-50c1f227e29cc590615e",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 11,
+              "column": 3
+            },
+            {
+              "title": "文字和按钮显示 - 应该显示标题和操作按钮",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1426,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:53:52.789Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-9a84b0d1faf22a82600b",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "按钮点击 - 点击立即体验按钮应该显示主应用",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2575,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:53:54.228Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-a9601b5995f3fb339bac",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "动画效果 - 文字渐变动画应该正常工作",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1433,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:53:56.817Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-01bd184189d53c8a0ce5",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 53,
+              "column": 3
+            },
+            {
+              "title": "响应式 - 移动设备应该适配",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1312,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:53:58.264Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-9e8e6e3f8fc51bddcdc2",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 68,
+              "column": 3
+            },
+            {
+              "title": "暗黑模式支持 - 应该支持系统暗黑模式",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1481,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:53:59.589Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-738d14e1a0a11f4ab996",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 84,
+              "column": 3
+            },
+            {
+              "title": "按钮交互 - 点击反馈应该正常",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3028,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:01.083Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-3beb80c30fb251880f35",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 96,
+              "column": 3
+            },
+            {
+              "title": "图形渲染 - CSS动画应该工作",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1533,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"none\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"none\"\u001b[39m\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\aurora-background.spec.js:136:41",
+                        "location": {
+                          "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\aurora-background.spec.js",
+                          "column": 41,
+                          "line": 136
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 134 |\u001b[39m     })\n \u001b[90m 135 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 136 |\u001b[39m     expect(animation\u001b[33m.\u001b[39manimationName)\u001b[33m.\u001b[39mnot\u001b[33m.\u001b[39mtoBe(\u001b[32m'none'\u001b[39m)\n \u001b[90m     |\u001b[39m                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 137 |\u001b[39m     expect(parseFloat(animation\u001b[33m.\u001b[39manimationDuration))\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\n \u001b[90m 138 |\u001b[39m     expect(animation\u001b[33m.\u001b[39mbackground\u001b[33m.\u001b[39mincludes(\u001b[32m'gradient'\u001b[39m))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\n \u001b[90m 139 |\u001b[39m   })\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\aurora-background.spec.js",
+                            "column": 41,
+                            "line": 136
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m\"none\"\u001b[39m\n\n  134 |     })\n  135 |\n> 136 |     expect(animation.animationName).not.toBe('none')\n      |                                         ^\n  137 |     expect(parseFloat(animation.animationDuration)).toBeGreaterThan(0)\n  138 |     expect(animation.background.includes('gradient')).toBe(true)\n  139 |   })\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\aurora-background.spec.js:136:41"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:04.125Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-aurora-background-极光背景组件测试-图形渲染---CSS动画应该工作-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\aurora-background.spec.js",
+                        "column": 41,
+                        "line": 136
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-0e204e2402a2de25bad3",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 107,
+              "column": 3
+            },
+            {
+              "title": "颜色和对比度 - 文字应该清晰可读",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3746,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:08.174Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-1b5cb7ce64235476ef81",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 141,
+              "column": 3
+            },
+            {
+              "title": "性能 - 极光动画不应影响主要功能",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4647,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:12.276Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "402a863469b7c39034d8-6f2a2e129e8190fb8b3e",
+              "file": "e2e/aurora-background.spec.js",
+              "line": 153,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e\\data-persistence.spec.js",
+      "file": "e2e/data-persistence.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "数据持久化测试",
+          "file": "e2e/data-persistence.spec.js",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "本地存储数据完整保存 - 任务和项目数据应该存在",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5691,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:16.957Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bdf4b681813b6b62b101-294e3e40822a31397a5d",
+              "file": "e2e/data-persistence.spec.js",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "新创建任务应该自动保存",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 11715,
+                      "error": {
+                        "message": "Error: 无法找到并点击选择器: button:has-text(\"新建任务\"), .apple-button:has-text(\"新建任务\")\n当前页面内容包含: 项目管理系统\n高效的看板式任务管理工具\n立即体验...",
+                        "stack": "Error: 无法找到并点击选择器: button:has-text(\"新建任务\"), .apple-button:has-text(\"新建任务\")\n当前页面内容包含: 项目管理系统\n高效的看板式任务管理工具\n立即体验...\n    at waitAndClick (C:\\Users\\K\\Desktop\\project-management-app\\tests\\support\\test-helpers.js:74:9)\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\data-persistence.spec.js:50:5",
+                        "location": {
+                          "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\support\\test-helpers.js",
+                          "column": 9,
+                          "line": 74
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39msupport\\test-helpers.js:74\n\n\u001b[0m \u001b[90m 72 |\u001b[39m   \u001b[90m// 如果所有选择器都失败了，记录当前页面内容\u001b[39m\n \u001b[90m 73 |\u001b[39m   \u001b[36mconst\u001b[39m currentContent \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m)\u001b[33m.\u001b[39minnerText()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 74 |\u001b[39m   \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`无法找到并点击选择器: ${selectorArray.join(', ')}\\n当前页面内容包含: ${currentContent.slice(0, 200)}...`\u001b[39m)\n \u001b[90m    |\u001b[39m         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 75 |\u001b[39m }\n \u001b[90m 76 |\u001b[39m\n \u001b[90m 77 |\u001b[39m \u001b[90m/**\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\support\\test-helpers.js",
+                            "column": 9,
+                            "line": 74
+                          },
+                          "message": "Error: 无法找到并点击选择器: button:has-text(\"新建任务\"), .apple-button:has-text(\"新建任务\")\n当前页面内容包含: 项目管理系统\n高效的看板式任务管理工具\n立即体验...\n\n   at support\\test-helpers.js:74\n\n  72 |   // 如果所有选择器都失败了，记录当前页面内容\n  73 |   const currentContent = await page.locator('body').innerText()\n> 74 |   throw new Error(`无法找到并点击选择器: ${selectorArray.join(', ')}\\n当前页面内容包含: ${currentContent.slice(0, 200)}...`)\n     |         ^\n  75 | }\n  76 |\n  77 | /**\n    at waitAndClick (C:\\Users\\K\\Desktop\\project-management-app\\tests\\support\\test-helpers.js:74:9)\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\data-persistence.spec.js:50:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:22.664Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-data-persistence-数据持久化测试-新创建任务应该自动保存-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\support\\test-helpers.js",
+                        "column": 9,
+                        "line": 74
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bdf4b681813b6b62b101-ef16a37c236db18593de",
+              "file": "e2e/data-persistence.spec.js",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "组件间数据同步 - 任务状态变更后应该是持久化的",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30409,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\data-persistence.spec.js",
+                            "column": 20,
+                            "line": 93
+                          },
+                          "message": "Error: locator.hover: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.kanban-task').filter({ hasText: '数据同步测试任务' })\u001b[22m\n\n\n  91 |     // 改变任务状态（通过拖拽或按钮）\n  92 |     const taskCard = await page.locator('.kanban-task').filter({ hasText: '数据同步测试任务' })\n> 93 |     await taskCard.hover()\n     |                    ^\n  94 |\n  95 |     // 尝试找到完成按钮\n  96 |     const completeBtn = await taskCard.locator('button:has-text(\"完成\")').first()\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\data-persistence.spec.js:93:20"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:54:37.047Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-data-persistence-数据持久化测试-组件间数据同步---任务状态变更后应该是持久化的-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bdf4b681813b6b62b101-a7632d8100e6c5612587",
+              "file": "e2e/data-persistence.spec.js",
+              "line": 74,
+              "column": 3
+            },
+            {
+              "title": "页面刷新后数据完整性",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10289,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:55:10.573Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bdf4b681813b6b62b101-2213ba9c39d86141628f",
+              "file": "e2e/data-persistence.spec.js",
+              "line": 110,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "e2e\\task-management.spec.js",
+      "file": "e2e/task-management.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "任务管理核心功能测试",
+          "file": "e2e/task-management.spec.js",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "应用主界面 - 应该显示默认项目",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 12697,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\nExpected pattern: \u001b[32m/待办|进行中|已完|todo|progress|done/\u001b[39m\nReceived string:  \u001b[31m\"\u001b[39m\n\u001b[31m    项目管理系统高效的看板式任务管理工具立即体验·········\u001b[39m\n\u001b[31m\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    9 × locator resolved to <body>…</body>\u001b[22m\n\u001b[2m      - unexpected value \"\u001b[22m\n\u001b[2m    项目管理系统高效的看板式任务管理工具立即体验\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\nExpected pattern: \u001b[32m/待办|进行中|已完|todo|progress|done/\u001b[39m\nReceived string:  \u001b[31m\"\u001b[39m\n\u001b[31m    项目管理系统高效的看板式任务管理工具立即体验·········\u001b[39m\n\u001b[31m\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    9 × locator resolved to <body>…</body>\u001b[22m\n\u001b[2m      - unexpected value \"\u001b[22m\n\u001b[2m    项目管理系统高效的看板式任务管理工具立即体验\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\"\u001b[22m\n\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:51:42",
+                        "location": {
+                          "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                          "column": 42,
+                          "line": 51
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 49 |\u001b[39m     } \u001b[36melse\u001b[39m {\n \u001b[90m 50 |\u001b[39m       \u001b[90m// 最小化检查 - 只要应用加载就算成功\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 51 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'body'\u001b[39m))\u001b[33m.\u001b[39mtoContainText(\u001b[35m/待办|进行中|已完|todo|progress|done/\u001b[39m)\n \u001b[90m    |\u001b[39m                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 52 |\u001b[39m     }\n \u001b[90m 53 |\u001b[39m   })\n \u001b[90m 54 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 42,
+                            "line": 51
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('body')\nTimeout: 5000ms\nExpected pattern: \u001b[32m/待办|进行中|已完|todo|progress|done/\u001b[39m\nReceived string:  \u001b[31m\"\u001b[39m\n\u001b[31m    项目管理系统高效的看板式任务管理工具立即体验·········\u001b[39m\n\u001b[31m\"\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('body')\u001b[22m\n\u001b[2m    9 × locator resolved to <body>…</body>\u001b[22m\n\u001b[2m      - unexpected value \"\u001b[22m\n\u001b[2m    项目管理系统高效的看板式任务管理工具立即体验\u001b[22m\n\u001b[2m    \u001b[22m\n\u001b[2m  \u001b[22m\n\u001b[2m\u001b[22m\n\u001b[2m\"\u001b[22m\n\n\n  49 |     } else {\n  50 |       // 最小化检查 - 只要应用加载就算成功\n> 51 |       await expect(page.locator('body')).toContainText(/待办|进行中|已完|todo|progress|done/)\n     |                                          ^\n  52 |     }\n  53 |   })\n  54 |\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:51:42"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:55:21.214Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-应用主界面---应该显示默认项目-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                        "column": 42,
+                        "line": 51
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b66e0d4b942f6ef10bc7-78068d1a3c430c1be57c",
+              "file": "e2e/task-management.spec.js",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "键盘导航支持 - 基本键盘交互（如果不存在则跳过）",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5846,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:58:49.100Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "b66e0d4b942f6ef10bc7-2c1c0beb6301dd629364",
+              "file": "e2e/task-management.spec.js",
+              "line": 481,
+              "column": 3
+            },
+            {
+              "title": "响应式设计 - 移动设备适配",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30470,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 62,
+                            "line": 517
+                          },
+                          "message": "Error: locator.evaluate: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.board-columns')\u001b[22m\n\n\n  515 |\n  516 |     // 检查看板列样式\n> 517 |     const boardStyles = await page.locator('.board-columns').evaluate(el => {\n      |                                                              ^\n  518 |       return window.getComputedStyle(el).gridTemplateColumns\n  519 |     })\n  520 |\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:517:62"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-11T07:58:54.969Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-响应式设计---移动设备适配-chromium\\error-context.md"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "b66e0d4b942f6ef10bc7-c660b032a50351b586bb",
+              "file": "e2e/task-management.spec.js",
+              "line": 509,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "任务CRUD操作",
+              "file": "e2e/task-management.spec.js",
+              "line": 55,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "创建新任务 - 点击新建任务按钮",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 4,
+                          "parallelIndex": 0,
+                          "status": "timedOut",
+                          "duration": 30349,
+                          "error": {
+                            "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                            "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                            },
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 18,
+                                "line": 58
+                              },
+                              "message": "Error: page.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button.apple-button:has-text(\"新建任务\")')\u001b[22m\n\n\n  56 |     test('创建新任务 - 点击新建任务按钮', async ({ page }) => {\n  57 |       // 点击新建任务按钮 - 使用正确的CSS选择器\n> 58 |       await page.click('button.apple-button:has-text(\"新建任务\")')\n     |                  ^\n  59 |\n  60 |       // 等待模态框出现 - 使用正确的模态框选择器\n  61 |       await page.waitForSelector('[role=\"dialog\"], .modal, .modal-container', { state: 'visible' })\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:58:18"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:55:36.556Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-创建新任务---点击新建任务按钮-chromium\\error-context.md"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-284464e6e6c814ae7712",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 56,
+                  "column": 5
+                },
+                {
+                  "title": "编辑现有任务 - 修改任务信息",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 5,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 11439,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"原始任务标题\"), .kanban-task:has-text(\"原始任务标题\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"原始任务标题\"), .kanban-task:has-text(\"原始任务标题\")').first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"原始任务标题\"), .kanban-task:has-text(\"原始任务标题\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"原始任务标题\"), .kanban-task:has-text(\"原始任务标题\")').first()\u001b[22m\n\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:122:30",
+                            "location": {
+                              "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                              "column": 30,
+                              "line": 122
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 120 |\u001b[39m       \u001b[90m// 找到任务卡片\u001b[39m\n \u001b[90m 121 |\u001b[39m       \u001b[36mconst\u001b[39m taskCard \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m`.kanban-task-card:has-text(\"${originalData.title}\"), .kanban-task:has-text(\"${originalData.title}\")`\u001b[39m)\u001b[33m.\u001b[39mfirst()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 122 |\u001b[39m       \u001b[36mawait\u001b[39m expect(taskCard)\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m     |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 123 |\u001b[39m\n \u001b[90m 124 |\u001b[39m       \u001b[90m// 悬停卡片并查找编辑按钮（如果有）\u001b[39m\n \u001b[90m 125 |\u001b[39m       \u001b[36mawait\u001b[39m taskCard\u001b[33m.\u001b[39mhover()\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 30,
+                                "line": 122
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"原始任务标题\"), .kanban-task:has-text(\"原始任务标题\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"原始任务标题\"), .kanban-task:has-text(\"原始任务标题\")').first()\u001b[22m\n\n\n  120 |       // 找到任务卡片\n  121 |       const taskCard = await page.locator(`.kanban-task-card:has-text(\"${originalData.title}\"), .kanban-task:has-text(\"${originalData.title}\")`).first()\n> 122 |       await expect(taskCard).toBeVisible()\n      |                              ^\n  123 |\n  124 |       // 悬停卡片并查找编辑按钮（如果有）\n  125 |       await taskCard.hover()\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:122:30"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:56:09.657Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-编辑现有任务---修改任务信息-chromium\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 30,
+                            "line": 122
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-01456e403394b12184c5",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 105,
+                  "column": 5
+                },
+                {
+                  "title": "删除任务 - 确认删除操作",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 6,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 10806,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"待删除测试任务\"), .kanban-task:has-text(\"待删除测试任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"待删除测试任务\"), .kanban-task:has-text(\"待删除测试任务\")').first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"待删除测试任务\"), .kanban-task:has-text(\"待删除测试任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"待删除测试任务\"), .kanban-task:has-text(\"待删除测试任务\")').first()\u001b[22m\n\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:178:30",
+                            "location": {
+                              "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                              "column": 30,
+                              "line": 178
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 176 |\u001b[39m       \u001b[90m// 找到并准备删除任务\u001b[39m\n \u001b[90m 177 |\u001b[39m       \u001b[36mconst\u001b[39m taskCard \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m`.kanban-task-card:has-text(\"${testTask.title}\"), .kanban-task:has-text(\"${testTask.title}\")`\u001b[39m)\u001b[33m.\u001b[39mfirst()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 178 |\u001b[39m       \u001b[36mawait\u001b[39m expect(taskCard)\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m     |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 179 |\u001b[39m\n \u001b[90m 180 |\u001b[39m       \u001b[90m// 悬停寻找删除按钮（如果存在）\u001b[39m\n \u001b[90m 181 |\u001b[39m       \u001b[36mawait\u001b[39m taskCard\u001b[33m.\u001b[39mhover()\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 30,
+                                "line": 178
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"待删除测试任务\"), .kanban-task:has-text(\"待删除测试任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"待删除测试任务\"), .kanban-task:has-text(\"待删除测试任务\")').first()\u001b[22m\n\n\n  176 |       // 找到并准备删除任务\n  177 |       const taskCard = await page.locator(`.kanban-task-card:has-text(\"${testTask.title}\"), .kanban-task:has-text(\"${testTask.title}\")`).first()\n> 178 |       await expect(taskCard).toBeVisible()\n      |                              ^\n  179 |\n  180 |       // 悬停寻找删除按钮（如果存在）\n  181 |       await taskCard.hover()\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:178:30"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:56:23.298Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-删除任务---确认删除操作-chromium\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 30,
+                            "line": 178
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-77befca328ecfbee4862",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 164,
+                  "column": 5
+                },
+                {
+                  "title": "切换任务完成状态 - 标记任务为完成",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 7,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 11360,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"测试完成任务\"), .kanban-task:has-text(\"测试完成任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"测试完成任务\"), .kanban-task:has-text(\"测试完成任务\")').first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"测试完成任务\"), .kanban-task:has-text(\"测试完成任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"测试完成任务\"), .kanban-task:has-text(\"测试完成任务\")').first()\u001b[22m\n\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:226:30",
+                            "location": {
+                              "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                              "column": 30,
+                              "line": 226
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 224 |\u001b[39m       \u001b[90m// 找到任务卡片\u001b[39m\n \u001b[90m 225 |\u001b[39m       \u001b[36mconst\u001b[39m taskCard \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m`.kanban-task-card:has-text(\"${testTask.title}\"), .kanban-task:has-text(\"${testTask.title}\")`\u001b[39m)\u001b[33m.\u001b[39mfirst()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 226 |\u001b[39m       \u001b[36mawait\u001b[39m expect(taskCard)\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m     |\u001b[39m                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 227 |\u001b[39m\n \u001b[90m 228 |\u001b[39m       \u001b[90m// 查找完成按钮（如果存在）\u001b[39m\n \u001b[90m 229 |\u001b[39m       \u001b[36mconst\u001b[39m completeButton \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m taskCard\u001b[33m.\u001b[39mlocator(\u001b[32m'button:has-text(\"完成\"), .complete-btn'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 30,
+                                "line": 226
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"测试完成任务\"), .kanban-task:has-text(\"测试完成任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"测试完成任务\"), .kanban-task:has-text(\"测试完成任务\")').first()\u001b[22m\n\n\n  224 |       // 找到任务卡片\n  225 |       const taskCard = await page.locator(`.kanban-task-card:has-text(\"${testTask.title}\"), .kanban-task:has-text(\"${testTask.title}\")`).first()\n> 226 |       await expect(taskCard).toBeVisible()\n      |                              ^\n  227 |\n  228 |       // 查找完成按钮（如果存在）\n  229 |       const completeButton = await taskCard.locator('button:has-text(\"完成\"), .complete-btn').first()\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:226:30"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:56:36.923Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-任务CRUD操作-切换任务完成状态---标记任务为完成-chromium\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 30,
+                            "line": 226
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-90bd25dfe6b40434fa6f",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 209,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "看板功能",
+              "file": "e2e/task-management.spec.js",
+              "line": 258,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "拖拽任务 - 在不同状态列之间移动",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 8,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 10727,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"待办移动任务\"), .kanban-task:has-text(\"待办移动任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"待办移动任务\"), .kanban-task:has-text(\"待办移动任务\")').first()\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"待办移动任务\"), .kanban-task:has-text(\"待办移动任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"待办移动任务\"), .kanban-task:has-text(\"待办移动任务\")').first()\u001b[22m\n\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:274:32",
+                            "location": {
+                              "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                              "column": 32,
+                              "line": 274
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 272 |\u001b[39m       \u001b[90m// 找到待办任务\u001b[39m\n \u001b[90m 273 |\u001b[39m       \u001b[36mconst\u001b[39m sourceTask \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m`.kanban-task-card:has-text(\"${todoTask.title}\"), .kanban-task:has-text(\"${todoTask.title}\")`\u001b[39m)\u001b[33m.\u001b[39mfirst()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 274 |\u001b[39m       \u001b[36mawait\u001b[39m expect(sourceTask)\u001b[33m.\u001b[39mtoBeVisible()\n \u001b[90m     |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 275 |\u001b[39m\n \u001b[90m 276 |\u001b[39m       \u001b[90m// 找到目标列\u001b[39m\n \u001b[90m 277 |\u001b[39m       \u001b[36mconst\u001b[39m targetColumn \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.kanban-column'\u001b[39m)\u001b[33m.\u001b[39mfilter({ hasText\u001b[33m:\u001b[39m \u001b[32m'进行中'\u001b[39m })\u001b[33m.\u001b[39mfirst()\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 32,
+                                "line": 274
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.kanban-task-card:has-text(\"待办移动任务\"), .kanban-task:has-text(\"待办移动任务\")').first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.kanban-task-card:has-text(\"待办移动任务\"), .kanban-task:has-text(\"待办移动任务\")').first()\u001b[22m\n\n\n  272 |       // 找到待办任务\n  273 |       const sourceTask = await page.locator(`.kanban-task-card:has-text(\"${todoTask.title}\"), .kanban-task:has-text(\"${todoTask.title}\")`).first()\n> 274 |       await expect(sourceTask).toBeVisible()\n      |                                ^\n  275 |\n  276 |       // 找到目标列\n  277 |       const targetColumn = await page.locator('.kanban-column').filter({ hasText: '进行中' }).first()\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:274:32"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:56:50.392Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-拖拽任务---在不同状态列之间移动-chromium\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 32,
+                            "line": 274
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-57e4845fc299925b8d21",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 259,
+                  "column": 5
+                },
+                {
+                  "title": "快速添加任务 - 在列内直接创建（如果不存在则跳过）",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 9,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 6382,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:57:03.950Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-7242b866e511a75a126a",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 300,
+                  "column": 5
+                },
+                {
+                  "title": "列操作 - 折叠和展开列（如果不存在则跳过）",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 9,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5742,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:57:10.591Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-ffbff3292d1e7cab1794",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 337,
+                  "column": 5
+                },
+                {
+                  "title": "任务搜索 - 过滤任务内容",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 9,
+                          "parallelIndex": 0,
+                          "status": "timedOut",
+                          "duration": 30390,
+                          "error": {
+                            "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                            "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                            },
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 18,
+                                "line": 387
+                              },
+                              "message": "Error: page.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button.apple-button.secondary:has-text(\"搜索\")')\u001b[22m\n\n\n  385 |\n  386 |       // 点击搜索按钮 - 使用正确的选择器\n> 387 |       await page.click('button.apple-button.secondary:has-text(\"搜索\")')\n      |                  ^\n  388 |\n  389 |       // 等待搜索框出现\n  390 |       await page.waitForSelector('.search-box, .search-input', { state: 'visible' })\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:387:18"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:57:16.348Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-任务搜索---过滤任务内容-chromium\\error-context.md"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-409de52b2f4937e9f1a3",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 371,
+                  "column": 5
+                },
+                {
+                  "title": "优先级过滤 - 只显示特定优先级任务",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 10,
+                          "parallelIndex": 0,
+                          "status": "timedOut",
+                          "duration": 30331,
+                          "error": {
+                            "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                            "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                          },
+                          "errors": [
+                            {
+                              "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                            },
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 18,
+                                "line": 420
+                              },
+                              "message": "Error: page.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('button.apple-button.secondary:has-text(\"筛选\")')\u001b[22m\n\n\n  418 |\n  419 |       // 打开过滤选项\n> 420 |       await page.click('button.apple-button.secondary:has-text(\"筛选\")')\n      |                  ^\n  421 |\n  422 |       // 等待筛选面板出现\n  423 |       await page.waitForSelector('.filter-area, .search-filter-area', { state: 'visible' }, { timeout: 5000 })\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:420:18"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:57:49.366Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-看板功能-优先级过滤---只显示特定优先级任务-chromium\\error-context.md"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-8e346e4a09297e809688",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 403,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "数据统计",
+              "file": "e2e/task-management.spec.js",
+              "line": 441,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "任务统计 - 显示正确的计数信息",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 11,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 15807,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.statistics-panel, .sidebar')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.statistics-panel, .sidebar')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.statistics-panel, .sidebar')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.statistics-panel, .sidebar')\u001b[22m\n\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:452:32",
+                            "location": {
+                              "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                              "column": 32,
+                              "line": 452
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 450 |\u001b[39m       \u001b[90m// 检查侧边栏统计\u001b[39m\n \u001b[90m 451 |\u001b[39m       \u001b[36mconst\u001b[39m statsPanel \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'.statistics-panel, .sidebar'\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 452 |\u001b[39m       \u001b[36mawait\u001b[39m expect(statsPanel)\u001b[33m.\u001b[39mtoBeVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m })\n \u001b[90m     |\u001b[39m                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 453 |\u001b[39m\n \u001b[90m 454 |\u001b[39m       \u001b[90m// 检查总数统计\u001b[39m\n \u001b[90m 455 |\u001b[39m       \u001b[36mawait\u001b[39m expect(statsPanel)\u001b[33m.\u001b[39mtoContainText(\u001b[35m/总数|总|汇总/\u001b[39m) \u001b[90m// 检查统计信息\u001b[39m\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                                "column": 32,
+                                "line": 452
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.statistics-panel, .sidebar')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.statistics-panel, .sidebar')\u001b[22m\n\n\n  450 |       // 检查侧边栏统计\n  451 |       const statsPanel = await page.locator('.statistics-panel, .sidebar')\n> 452 |       await expect(statsPanel).toBeVisible({ timeout: 10000 })\n      |                                ^\n  453 |\n  454 |       // 检查总数统计\n  455 |       await expect(statsPanel).toContainText(/总数|总|汇总/) // 检查统计信息\n    at C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js:452:32"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:58:22.456Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\\video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\K\\Desktop\\project-management-app\\test-results\\e2e-task-management-任务管理核心功能测试-数据统计-任务统计---显示正确的计数信息-chromium\\error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "C:\\Users\\K\\Desktop\\project-management-app\\tests\\e2e\\task-management.spec.js",
+                            "column": 32,
+                            "line": 452
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-5d115b4bd342a3f9f125",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 442,
+                  "column": 5
+                },
+                {
+                  "title": "空状态处理 - 当没有任务时显示提示",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 12,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7750,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2025-11-11T07:58:41.078Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "b66e0d4b942f6ef10bc7-4232ddf690e79a98e8c0",
+                  "file": "e2e/task-management.spec.js",
+                  "line": 462,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-11-11T07:53:48.512Z",
+    "duration": 338547.54,
+    "expected": 15,
+    "skipped": 0,
+    "unexpected": 13,
+    "flaky": 0
+  }
+}
